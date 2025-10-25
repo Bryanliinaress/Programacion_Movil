@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name" translatable="false">AplicacionSencilla</string>
+    <string name="textoCartas">"Card Number "</string>
+    <string name="textoPrincipal">"Nobody has pressed the button "</string>
+    <string name="botonPrincipal">Press me</string>
+    <string name="botonReseteo">Reset</string>
+    <string name="botonPrincipalPulsado">"Bryan Linares has pressed the button "</string>
+
+</resources>

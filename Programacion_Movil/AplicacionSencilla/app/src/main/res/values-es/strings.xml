@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="botonReseteo">Resetear valor</string>
+    <string name="botonPrincipalPulsado">Bryan Linares ha pulsado el botón</string>
+    <string name="textoCartas">"Tarjeta Numero "</string>
+    <string name="textoPrincipal">" Nadie a pulsado el boton"</string>
+    <string name="botonPrincipal">Pulsame</string>
+</resources>
